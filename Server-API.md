@@ -1,1 +1,0 @@
-## Server to Server Guide
